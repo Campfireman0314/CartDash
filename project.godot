@@ -10,9 +10,9 @@ config_version=5
 
 [application]
 
-config/name="RobinTest0131"
+config/name="CardDash"
 run/main_scene="uid://bmp3n6e25stb0"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.6", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
@@ -21,7 +21,7 @@ FmodManager="*uid://cds10pm7hwn3p"
 
 [dotnet]
 
-project/assembly_name="RobinTest0131"
+project/assembly_name="CartDash"
 
 [editor_plugins]
 
