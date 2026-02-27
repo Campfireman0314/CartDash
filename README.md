@@ -1,2 +1,2 @@
 # CartDash
-A indie game project plotting street vendors tragedy.
+An indie game project plotting street vendors tragedy.
