@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://f2tqmekgjojv"]
+
+[ext_resource type="Script" uid="uid://chqlcaei4fr6j" path="res://scripts/gui/TestPlayerHUD.cs" id="1_khgfa"]
+
+[node name="TestPlayerHUD" type="CanvasLayer" unique_id=1920367278]
+script = ExtResource("1_khgfa")
+PowerLabelPath = NodePath("Control/VBoxContainer/PowerLabel")
+DashLabelPath = NodePath("Control/VBoxContainer/DashLabel")
+
+[node name="Control" type="Control" parent="." unique_id=1257692772]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=828374452]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PowerLabel" type="Label" parent="Control/VBoxContainer" unique_id=729163956]
+layout_mode = 2
+
+[node name="DashLabel" type="Label" parent="Control/VBoxContainer" unique_id=1685558947]
+layout_mode = 2

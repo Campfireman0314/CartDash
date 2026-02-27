@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bkljirnr4wee1"]
+
+[ext_resource type="Script" uid="uid://btdrpjaa8axvo" path="res://scripts/gameplay/pawns/Player3D.cs" id="1_um8lo"]
+[ext_resource type="PackedScene" uid="uid://dupivgs6v0l6y" path="res://materials/models/kenny/characters/character-b.glb" id="2_spc5n"]
+[ext_resource type="Script" uid="uid://ulo7wtej2b2b" path="res://scripts/gameplay/actions/AttackArea3D.cs" id="2_x3d5u"]
+[ext_resource type="Script" uid="uid://duqscxvtx60pi" path="res://scripts/gameplay/camera/CameraDirector.cs" id="3_camdir"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_um8lo"]
+height = 2.5
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x3d5u"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1426248766]
+collision_layer = 5
+collision_mask = 5
+script = ExtResource("1_um8lo")
+CameraPath = NodePath("CameraRig/Pivot/SpringArm/Camera3D")
+PivotPath = NodePath("CameraRig/Pivot")
+AttackAreaPath = NodePath("AttackArea")
+VisualPath = NodePath("Visual")
+
+[node name="Visual" type="Node3D" parent="." unique_id=775537955]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Character" parent="Visual" unique_id=2122642022 instance=ExtResource("2_spc5n")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=469596185]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 1.25, 0)
+shape = SubResource("CapsuleShape3D_um8lo")
+
+[node name="CameraRig" type="Node3D" parent="." unique_id=1288995578]
+
+[node name="Pivot" type="Node3D" parent="CameraRig" unique_id=1302986367]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SpringArm" type="SpringArm3D" parent="CameraRig/Pivot" unique_id=1726914681]
+transform = Transform3D(1, 0, 0, 0, 0.9795753, 0.20107792, 0, -0.20107792, 0.9795753, 0, 2, 0)
+spring_length = 5.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig/Pivot/SpringArm" unique_id=1987711074]
+far = 600.0
+
+[node name="CameraDirector" type="Node" parent="CameraRig" unique_id=1815685181 groups=["camera_director"]]
+script = ExtResource("3_camdir")
+PivotPath = NodePath("../Pivot")
+SpringArmPath = NodePath("../Pivot/SpringArm")
+CameraPath = NodePath("../Pivot/SpringArm/Camera3D")
+
+[node name="AttackArea" type="Area3D" parent="." unique_id=309367195]
+transform = Transform3D(1.4999999, 0, 0, 0, 1.4999999, 0, 0, 0, 1.5, 0, 1.25, -1.3)
+collision_layer = 8
+collision_mask = 4
+script = ExtResource("2_x3d5u")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AttackArea" unique_id=2009406116]
+shape = SubResource("BoxShape3D_x3d5u")

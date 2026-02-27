@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://mvgv6hpqgmst"]
+
+[ext_resource type="PackedScene" uid="uid://cnftvumoko34o" path="res://prefabs/pawns/Officer.tscn" id="1_abd41"]
+[ext_resource type="Script" uid="uid://jyhw2dvru3y2" path="res://scripts/gameplay/pawns/OfficerSpawner.cs" id="1_mio1y"]
+[ext_resource type="PackedScene" uid="uid://bkljirnr4wee1" path="res://prefabs/pawns/Player.tscn" id="2_iuktu"]
+[ext_resource type="Script" uid="uid://c7h7ns24exgfm" path="res://scripts/gameplay/directors/HeatSystem.cs" id="4_bbbao"]
+[ext_resource type="PackedScene" uid="uid://f2tqmekgjojv" path="res://prefabs/gui/TestPlayerHUD.tscn" id="5_bbbao"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_drfc0"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ajyfp"]
+sky_material = SubResource("ProceduralSkyMaterial_drfc0")
+
+[sub_resource type="Environment" id="Environment_rc06c"]
+background_mode = 2
+sky = SubResource("Sky_ajyfp")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_j451w"]
+size = Vector2(100, 100)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_drfc0"]
+diffuse_mode = 1
+albedo_color = Color(0.23921569, 0.23921569, 0.23921569, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_drfc0"]
+size = Vector3(100, 1, 100)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_abd41"]
+vertices = PackedVector3Array(-49.5, 1, -49.5, -49.5, 1, 49.5, 49.5, 0.5, 49.5, 49.5, 0.5, -49.5, -23.951614, 0.5, -49.5, -23.951614, 0.5, 49.5)
+polygons = [PackedInt32Array(0, 4, 1), PackedInt32Array(1, 4, 5), PackedInt32Array(5, 4, 3), PackedInt32Array(5, 3, 2)]
+geometry_source_geometry_mode = 1
+
+[node name="EscapeDemo" type="Node3D" unique_id=1072350922]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1778627321]
+environment = SubResource("Environment_rc06c")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1183472190]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Buildings" type="Node3D" parent="." unique_id=1538714039]
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=1520719615 groups=["navigation_mesh_source_group"]]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=1155125830]
+transform = Transform3D(0.9999489, 0.010105284, 0, -0.010105284, 0.9999489, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("PlaneMesh_j451w")
+surface_material_override/0 = SubResource("StandardMaterial3D_drfc0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=750313570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_drfc0")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=482340991]
+navigation_mesh = SubResource("NavigationMesh_abd41")
+
+[node name="Directors" type="Node" parent="." unique_id=1836468306]
+
+[node name="HeatSystem" type="Node" parent="Directors" unique_id=315755271]
+script = ExtResource("4_bbbao")
+
+[node name="Pawns" type="Node" parent="." unique_id=1911559940]
+
+[node name="OfficerSpawner" type="Node3D" parent="Pawns" unique_id=1543965222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 2)
+script = ExtResource("1_mio1y")
+OfficerScene = ExtResource("1_abd41")
+SpawnPointsPath = NodePath("OfficerSpawnPoints")
+OfficersRootPath = NodePath("Officers")
+PlayerPath = NodePath("../PlayerSpawn/Player")
+HeatSystemPath = NodePath("../../Directors/HeatSystem")
+
+[node name="OfficerSpawnPoints" type="Node3D" parent="Pawns/OfficerSpawner" unique_id=1907625004]
+
+[node name="SpawnPosition1" type="Marker3D" parent="Pawns/OfficerSpawner/OfficerSpawnPoints" unique_id=515099626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 0, 0)
+
+[node name="SpawnPosition2" type="Marker3D" parent="Pawns/OfficerSpawner/OfficerSpawnPoints" unique_id=2112784879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 26.099)
+
+[node name="SpawnPosition3" type="Marker3D" parent="Pawns/OfficerSpawner/OfficerSpawnPoints" unique_id=1737281828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0, 4)
+
+[node name="Officers" type="Node3D" parent="Pawns/OfficerSpawner" unique_id=1875148182]
+
+[node name="PlayerSpawn" type="Node3D" parent="Pawns" unique_id=860798195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+
+[node name="Player" parent="Pawns/PlayerSpawn" unique_id=1426248766 instance=ExtResource("2_iuktu")]
+HeatSystemPath = NodePath("../../../Directors/HeatSystem")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Pawns/PlayerSpawn/Player" unique_id=2124536879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+light_energy = 1.634
+light_indirect_energy = 1.694
+light_specular = 0.0
+
+[node name="GUI" type="Node" parent="." unique_id=861633349]
+
+[node name="TestPlayerHUD" parent="GUI" unique_id=1920367278 instance=ExtResource("5_bbbao")]
+PlayerPath = NodePath("../../Pawns/PlayerSpawn/Player")
