@@ -21,7 +21,7 @@ status: "ready"
 ## Audio Cues
 
 | Audio ID | Triggering state | Source / event / layer | Parameters | Transition / stop | Persistence | Masking priority | Proposed owner | Evidence IDs |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AUD-01 | Telegraph 前缘 | 正常夜市底层中的街口远处对讲机、车辆怠速或短促哨声；与发电机、火锅交谈和末班交通保持声纹差异 | `enforcement_stage=1`, 空间距离 | 不使用警报突入；随路径接近自然增大 | 重复遭遇使用同一声纹，让玩家本人学习识别，不保存技能值 | 低于近场对白，高于远端交通底噪 | FMOD 空间事件，由巡逻路径发射 | EVID-04 |
 | AUD-02 | 邻摊反应 | 警告喊声、卷帘门、桌椅折叠、锅具装车以及突然中断的火锅交谈和收款节奏 | `crowd_tension`, `social_support` | 多个真实声源错峰进入；Passing 时降低商业层 | 某些订单声或摊位声可能不再恢复 | 方位警告高于收款提示，折叠声不遮盖关键对白 | 摊位发射器与街道声景控制器 | EVID-04 |
 | AUD-03 | 火锅摊表演 | 车轮远去、老板故意放松的杯具声与含混寒暄 | `social_support`, `crowd_tension` | 帮助分支改变寒暄对象与近场物品声；Passing 后停止表演对白 | 玩家是否得到掩护进入关系记录 | 老板近场对白高于远端对讲机，杯具声保持次要 | `HotpotCoverPerformance` 与对话事件 | EVID-04, EVID-05 |
