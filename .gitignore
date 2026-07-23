@@ -17,3 +17,7 @@ mono_crash.*.json
 
 # Visual studio code ignores
 .vscode/
+
+# Python tooling caches
+__pycache__/
+*.py[cod]

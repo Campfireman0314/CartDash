@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cart Dash Story to Play"
+  short_description: "Turn story beats into traceable playable slices"
+  default_prompt: "Use $cartdash-story-to-play to translate this Cart Dash story beat into a traceable playable experience slice."
