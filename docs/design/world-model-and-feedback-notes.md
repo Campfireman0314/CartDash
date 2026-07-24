@@ -52,7 +52,7 @@ The world currently has five connected layers.
 ### 1. Livelihood
 
 - Find or negotiate a place to sell.
-- Carry stock and maintain the cart.
+- Carry stock and maintain, repair, or replace the electric vending tricycle.
 - Serve customers and earn enough for a concrete need.
 - Decide whether another sale is worth continued exposure.
 
@@ -67,8 +67,17 @@ The world currently has five connected layers.
 
 - Authority should escalate through recognizable behavior rather than instantly
   switching from idle to lethal pursuit.
-- A possible dramatic ladder is observation, warning, inspection, obstruction,
-  confiscation, restraint, pursuit, reinforcement, and retaliation.
+- On-duty city-management officers must appear in recognizable work uniforms. Once
+  vendors confirm their presence, evacuation is the default street response; routine
+  on-site interviews, stall-by-stall surveys, and voluntary registration while trade
+  continues are outside the world model.
+- Direct conversation begins only after a vendor, vehicle, or goods have been blocked,
+  caught, or entered formal handling. Route, schedule, and relationship intelligence
+  must already come from complaints, observation, footage, property sources, or other
+  off-street records.
+- A possible dramatic ladder is off-street observation, a posted warning, uniformed
+  point clearance, route obstruction, confiscation, restraint, pursuit,
+  reinforcement, and retaliation.
 - Exact stages and thresholds remain deferred until the story establishes what kind
   of city and institution these officers represent.
 
@@ -87,6 +96,24 @@ The world currently has five connected layers.
 - Officer knockdowns and property damage should have consequences beyond the current
   encounter.
 - Failure should produce story and altered circumstances, not only a reset screen.
+
+## Vehicle Progression And The Repair Shop
+
+- The starting vehicle is a small, aging electric vending tricycle that can also be
+  pushed through narrow passages or when its battery sags.
+- The street repair shop owns diagnosis, repair, modification, and vehicle trade-in.
+  It is a physical place in the street, not a detached upgrade menu.
+- Tires affect grip, steering stability, puncture risk, and the readable sound of
+  wheel damage. A larger battery extends usable range and sustained escape power at
+  the cost of cash, weight, and charging burden.
+- A larger tricycle increases stock and work-surface capacity, but also increases
+  turning radius, visibility, hiding difficulty, and the time needed to clear a busy
+  vending position.
+- Repairs and upgrades consume money and trading time. Vehicle condition must remain
+  legible through lean, wheel noise, voltage sag, acceleration, steering, and cargo
+  movement rather than a single abstract vehicle score.
+- The repair-shop owner can observe the nearby junction and participate in the
+  warning network, but the fixed shop is not an unconditional safe house.
 
 ## Feedback Structure
 
@@ -124,6 +151,9 @@ Feedback needs to operate at four timescales:
    and identity should all be perceptible through its condition and contents.
 8. **Satire should emerge from rules and consequences.** Dialogue can sharpen the
    humor, but the institution's absurd logic must be visible in play.
+9. **Vehicle upgrades should exchange constraints, not erase them.** More range,
+   stability, or capacity must introduce a visible cost in cash, weight, size, charge,
+   route access, or repair dependency.
 
 ## Risks To Avoid
 
@@ -146,6 +176,8 @@ The following should not be fixed yet:
 - Which pedestrians can help and why.
 - How persistent officer and neighborhood memory should be.
 - The balance between authored chase sequences and systemic encounters.
+- Exact battery capacity, tire wear, repair prices, trade-in values, and whether every
+  vehicle configuration remains available in later chapters.
 
 These decisions depend on the protagonist's needs, the city's political logic, the
 story timespan, and the intended ending.
