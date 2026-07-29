@@ -16,15 +16,15 @@ PASS
 | Gate | Result | Evidence or required revision |
 | --- | --- | --- |
 | Dramatic purpose exists for every mechanic | PASS | 五个机制分别服务预兆、取舍、社会表演、经过结果与余波 |
-| Consequential states have perceivable feedback | PASS | 暴露、撤离、支持、掩护与损耗均映射到现场对象、声音或后续协助 |
+| Consequential states have perceivable feedback | PASS | 暴露、撤离、具体互助事件、掩护与损耗均映射到现场对象、声音或后续协助 |
 | Visual and audio cues describe the same state | PASS | 两者从完整夜市基线出发，共享 Telegraph、ConfirmedEvacuation、Cover、Passing、Recovery；确认帧同步呈现醒目标识、制式工装、关火和车轮移动 |
-| Major choices leave social or material residue | PASS | 每条选择改变收入、货损、支持度、暴露或警告记录 |
+| Major choices leave social or material residue | PASS | 每条选择改变收入、货损、具体互助记录、暴露或警告记录 |
 | All implementation tasks trace to beats | PASS | BEAT-01 至 BEAT-05 均链接具体 IMPL 路径与 EVID |
 | Source fact, canon, inference, and proposal are separated | PASS | 体验简报逐项标记 CANON、INFERENCE 与 PROPOSAL |
 | Numbers state real-world meaning and a tuning hypothesis | PASS | 三项范围均说明生活含义、假设与所需证据 |
 | Perspective reveals no impossible information | PASS | 标题转场只沿同一街道升降且不展示被略过时段；镜头归位后，夜间预兆来自可见人流、可听声源、邻摊行为和现场路径；弟弟离场后不提供全知画面 |
 | Verification evidence covers the dramatic contract | PASS | 三种宽高比录像、状态日志、FMOD 捕获和叙事复核共同覆盖 |
-| Every cue parameter has an authoritative state owner | PASS | `enforcement_stage`、`crowd_tension`、`social_support` 与订单等待均映射到明确所有者和转换 |
+| Every cue parameter has an authoritative state owner | PASS | `enforcement_stage`、`crowd_tension`、`hotpot_cover_state` 与订单等待均映射到明确所有者和转换；掩护状态由具体互助事件推导，不保存统一支持度 |
 | Every canonical actor and prop has a runtime mapping | PASS | 摊车、等待顾客、火锅表演者、穿制式工装的巡逻人员与醒目标识车辆均有具体 prefab、脚本或前置任务 |
 | Task dependencies and test execution are reproducible | PASS | `DayState` 先于掩护绑定；四个测试场景均列入 EVID-02 命令清单 |
 | Viewport evidence covers distinct aspect ratios | PASS | EVID-03 覆盖 16:9、64:27 与 4:3，并需在三种视口中验证夜间远端人影、邻摊动作和空间声源可读性 |

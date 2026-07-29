@@ -5,6 +5,11 @@
 Use visual design to make social and systemic state readable without turning the world
 into a tactical overlay.
 
+Read `docs/design/art-audio-direction-bible.md` first. That repository document owns
+the canonical style, setting, rendering, lighting, weather, character, animation,
+camera, UI, accessibility, and performance constraints. This reference only explains
+how to specify those constraints inside an experience slice.
+
 ## Over-The-Shoulder Staging
 
 - Keep enough peripheral space to read customers, neighboring vendors, exits, and
@@ -55,4 +60,3 @@ For each `VIS` cue, record:
 - persistence after the beat;
 - failure case at the widest and narrowest supported view;
 - implementation owner or proposed Godot entity.
-

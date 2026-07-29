@@ -78,6 +78,13 @@ The world currently has five connected layers.
 - A possible dramatic ladder is off-street observation, a posted warning, uniformed
   point clearance, route obstruction, confiscation, restraint, pursuit,
   reinforcement, and retaliation.
+- Patrol schedules, traffic, customers, and minor incidents use controlled randomness
+  inside authored chapter envelopes. Major dramatic events and required causal order
+  remain authored.
+- Across one campaign, enforcement may learn escape habits only from credible
+  observation, footage, complaints, or witnesses. Changed patrol routes and blocked
+  exits must be telegraphed before they remove an option, and this learned history
+  resets for a new campaign.
 - Exact stages and thresholds remain deferred until the story establishes what kind
   of city and institution these officers represent.
 
@@ -174,8 +181,9 @@ The following should not be fixed yet:
 - The final number of enforcement stages.
 - Whether arrest, confiscation, injury, or debt is the primary failure pressure.
 - Which pedestrians can help and why.
-- How persistent officer and neighborhood memory should be.
-- The balance between authored chase sequences and systemic encounters.
+- Exact retention, weighting, telegraph timing, and counterplay for campaign-local
+  patrol learning and neighborhood memory.
+- Exact controlled-randomness pools inside each authored chapter and escape envelope.
 - Exact battery capacity, tire wear, repair prices, trade-in values, and whether every
   vehicle configuration remains available in later chapters.
 

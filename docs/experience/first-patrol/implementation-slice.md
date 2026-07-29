@@ -36,7 +36,7 @@ status: "ready"
 | Cart load, pack progress, and damage | 拟新增 `VendorCart3D` | 玩家移动、暴露、视听提示、日结算 | 跨当前工作日 |
 | Exposure | `PatrolEncounter3D` 从摊车展开、视线和行为计算 | 经过结算、视听提示 | 遭遇后写入日记录 |
 | Crowd tension | `PatrolEncounter3D` 依据巡逻阶段、可见人群反应和 Recovery 进度计算 | 人群表演、`StreetAudioBridge`、FMOD 参数 | 当前遭遇；不跨日保存 |
-| Social support and material residue | 拟新增章节 `DayState` | 火锅摊掩护、后续预警、库存和警告分支 | 跨可玩日 |
+| Concrete relationship events and material residue | 拟新增章节 `DayState` | 火锅摊读取与本摊相关的帮助对象、行为、见证者和风险记录；库存和警告分支 | 跨可玩日 |
 | Waiting customer state and trust | 拟新增 `WaitingCustomer3D`，结果写入 `DayState` | 订单交互、顾客视听提示、日结算 | 当前订单；结果跨可玩日 |
 | Patrol cue literacy | 玩家本人通过重复声纹学习 | 不设游戏状态消费者 | 不保存数值；由重复遭遇设计验证 |
 
@@ -46,9 +46,9 @@ status: "ready"
 | --- | --- | --- | --- |
 | MECH-01 | Proposed | `scripts/gameplay/directors/PatrolEncounter3D.cs` | 管理 Routine、Telegraph、ConfirmedEvacuation、Passing、Recovery 与分支结果；身份确认要求醒目标识车辆和制式工装进入可辨范围 |
 | MECH-02 | Proposed | `scripts/gameplay/interactions/PlayerActionRouter.cs`, `scripts/gameplay/interactions/VendorWorkState.cs` | 表示订单、收摊、协助和转移的可中断进度；ConfirmedEvacuation 强制退出 Serving 并隔离继续制作与击倒输入 |
-| MECH-03 | Proposed | `prefabs/stalls/HotpotCoverPerformance.tscn`, `scripts/gameplay/stalls/HotpotCoverPerformance.cs` | 表演假顾客策略并根据支持度提供解释、遮挡或看守 |
+| MECH-03 | Proposed | `prefabs/stalls/HotpotCoverPerformance.tscn`, `scripts/gameplay/stalls/HotpotCoverPerformance.cs` | 表演假顾客策略，并根据火锅老板亲历或可信得知的具体互助事件提供解释、遮挡或看守 |
 | MECH-04 | Proposed | `prefabs/pawns/PatrolOfficer.tscn`, `scripts/gameplay/pawns/PatrolOfficer3D.cs` | 沿 authored path 经过、观察和口头警告，不进入追逐 |
-| MECH-05 | Proposed | `scripts/gameplay/story/DayState.cs` | 保存收入、货损、支持度、暴露与警告记录 |
+| MECH-05 | Proposed | `scripts/gameplay/story/DayState.cs` | 保存收入、货损、带对象与见证来源的互助事件、暴露与警告记录 |
 | VIS-01 | Proposed | `prefabs/encounters/FirstPatrol.tscn/CrowdCues` | 用可控占位角色验证人流方向变化 |
 | VIS-02 | Proposed | `prefabs/encounters/FirstPatrol.tscn/StallCues` | 驱动邻摊错峰收拾与恢复表演 |
 | VIS-03 | Proposed | `prefabs/stalls/HotpotCoverPerformance.tscn` | 呈现火锅车撤离、老板假装顾客与社会掩护 |
@@ -69,9 +69,9 @@ status: "ready"
 | IMPL-01 | None | `scripts/gameplay/directors/PatrolEncounter3D.cs`, `prefabs/encounters/FirstPatrol.tscn`, `tests/scenes/FirstPatrolStateTests.tscn` | 建立夜间街道配置、巡逻阶段、路径与低烈度结果数据契约 | 测试场景只在标题转场完成、越肩镜头归位并恢复控制后进入 Routine；四组邻摊齐聚且火锅摊已营业，随后按 Routine -> Telegraph -> ConfirmedEvacuation -> Passing -> Recovery 发出信号，ConfirmedEvacuation 的画面证据同时包含醒目标识车辆与制式工装，且没有追逐信号 | EVID-01, EVID-02 |
 | IMPL-02 | IMPL-01 | `scripts/gameplay/interactions/PlayerActionRouter.cs`, `scripts/gameplay/pawns/Player3D.cs`, `prefabs/pawns/Player.tscn` | 增加上下文动作路由；经营章节中 E 键优先交互并禁用 `DoKnockdownPulse()`；ConfirmedEvacuation 后禁用继续制作和收款，只保留关火、收拢、弃物、协助与移动 | 状态进入 ConfirmedEvacuation 的同帧中断 Serving；之后订单交互不能继续推进，撤离交互与移动仍可用，巡逻角色进入攻击区域时按 E 不会击倒 | EVID-01, EVID-02, EVID-03 |
 | IMPL-03 | IMPL-02 | `scripts/gameplay/props/VendorCart3D.cs`, `prefabs/props/VendorCart.tscn`, `scripts/gameplay/interactions/VendorWorkState.cs`, `tests/scenes/VendorCartWorkStateTests.tscn` | 建立可见摊车、装载、收摊、损耗和暴露贡献的最小运行时实体 | 越肩镜头中摊车持续可见，四项行为竞争同一撤离窗口 | EVID-01, EVID-02, EVID-03 |
-| IMPL-05 | IMPL-02, IMPL-03 | `scripts/gameplay/story/DayState.cs`, `tests/scenes/DayStatePatrolOutcomeTests.tscn` | 保存订单、损耗、支持度、暴露与警告结果；明确不保存巡逻识别技能值 | 重新加载测试章节后结果仍可查询，同一远端声纹仍由玩家自行识别 | EVID-02, EVID-03 |
+| IMPL-05 | IMPL-02, IMPL-03 | `scripts/gameplay/story/DayState.cs`, `tests/scenes/DayStatePatrolOutcomeTests.tscn` | 保存订单、损耗、具体互助事件、暴露与警告结果；互助事件包含对象、行为、见证来源与风险，不汇总成支持度；明确不保存巡逻识别技能值 | 重新加载测试章节后结果仍可逐项查询，同一远端声纹仍由玩家自行识别 | EVID-02, EVID-03 |
 | IMPL-07 | IMPL-02, IMPL-05 | `scripts/gameplay/customers/WaitingCustomer3D.cs`, `prefabs/customers/WaitingCustomer.tscn`, `tests/scenes/WaitingCustomerPatrolTests.tscn` | 建立等待顾客实体、订单反馈、退款债务和顾客信任结果 | Telegraph 阶段顾客可等待或离开；ConfirmedEvacuation 后不能等待继续制作，只能离场或留下事后退款结果，并写入 `DayState` | EVID-02, EVID-03, EVID-05 |
-| IMPL-04 | IMPL-01, IMPL-03, IMPL-05, IMPL-07 | `scripts/gameplay/stalls/HotpotCoverPerformance.cs`, `prefabs/stalls/HotpotCoverPerformance.tscn`, `scripts/gameplay/audio/StreetAudioBridge.cs` | 绑定 VIS-01 至 VIS-06 与 AUD-01 至 AUD-06，并实现火锅表演、顾客反馈和社会掩护分支 | 表演在巡逻抵达前完成；支持度改变遮挡、对白和物品看守；`crowd_tension` 转换可追踪 | EVID-03, EVID-04, EVID-05 |
+| IMPL-04 | IMPL-01, IMPL-03, IMPL-05, IMPL-07 | `scripts/gameplay/stalls/HotpotCoverPerformance.cs`, `prefabs/stalls/HotpotCoverPerformance.tscn`, `scripts/gameplay/audio/StreetAudioBridge.cs` | 绑定 VIS-01 至 VIS-06 与 AUD-01 至 AUD-06，并实现火锅表演、顾客反馈和社会掩护分支 | 表演在巡逻抵达前完成；与火锅摊相关的具体互助事件推导 NoCover、ObjectWatch 或 PhysicalCover，并改变遮挡、对白和物品看守；`crowd_tension` 转换可追踪 | EVID-03, EVID-04, EVID-05 |
 | IMPL-06 | IMPL-01, IMPL-02, IMPL-03, IMPL-04, IMPL-05, IMPL-07 | `scene/chapters/Chapter01Day.tscn`, `prefabs/transitions/DayToNightTitleTransition.tscn`, `prefabs/encounters/FirstPatrol.tscn`, `project.godot` | 在独立章节宿主中衔接昼夜标题转场与故事板 07-09；镜头归位和控制恢复前不得激活巡逻，不实例化 `OfficerSpawner`、追逐型 `Officer3D` 或测试 HUD | 标题转场直接进入完整夜市，正常经营基线清晰存在后才出现首个预兆；四条核心选择均完成遭遇且产生不同余波，章节运行中不存在自动追逐和增援 | EVID-02, EVID-03, EVID-04, EVID-05 |
 
 ## Evidence Plan

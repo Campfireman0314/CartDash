@@ -5,6 +5,12 @@
 Use sound to reveal labor, commerce, social relationships, spatial pressure, and
 institutional escalation before relying on music or HUD warnings.
 
+Read `docs/design/art-audio-direction-bible.md` and
+`docs/design/accessibility-replay-and-input-policy.md` first. Those repository
+documents own the canonical sound world, voice layers, music restraint, captioning,
+mix, and redundant-cue requirements. This reference only explains how to specify them
+inside an experience slice.
+
 ## Diegetic Layers
 
 Design from these layers as relevant:
@@ -33,8 +39,10 @@ Design from these layers as relevant:
 ## Music
 
 Use music sparingly. Prefer rhythms emerging from work and the street. When score is
-used, map it to dramatic transition rather than raw danger level. Silence may carry
-more weight after confiscation or disappearance than a tragic cue.
+used, map it to dramatic transition rather than raw danger level. Build pursuit music
+gradually instead of jumping to a climax at first confirmation. After confiscation or
+clearance, remove BGM while retaining a thin credible environmental bed rather than
+designing theatrical total silence.
 
 ## Provisional FMOD State Vocabulary
 
@@ -47,7 +55,6 @@ Treat these as proposals until the project audio model is agreed:
 | `crowd_tension` | local social reaction, not global danger | continuous 0-1 |
 | `cart_load` | audible physical load and cookware movement | continuous 0-1 |
 | `cart_damage` | persistent mechanical degradation | continuous 0-1 |
-| `social_support` | nearby willingness to warn or assist | continuous 0-1 |
 
 Do not create parameters without a gameplay owner and an audible test plan.
 
@@ -62,4 +69,3 @@ For each `AUD` cue, record:
 - masking priority;
 - persistence or changed absence afterward;
 - verification capture or listening test.
-

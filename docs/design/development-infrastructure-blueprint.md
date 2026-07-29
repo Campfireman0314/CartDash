@@ -76,7 +76,9 @@ blocker, not a later content-polish task.
 6. **Cross-discipline cues share state.** Graphics, animation, FMOD, haptics, and UI
    subscribe to named transitions from the same owner.
 7. **Failures persist by design.** Confiscation, spoilage, debt, damage, and social
-   consequences use explicit recovery paths rather than scene reload as recovery.
+   consequences change the continuing campaign. Normal mode still permits deliberate
+   rollback to an earlier authored safe state; persistence describes simulation after
+   the player accepts and continues from an outcome, not a ban on reloading.
 8. **Build vertical evidence early.** Each milestone ends with a playable capture,
    state inspection, performance result, and automated check where practical.
 
@@ -156,8 +158,14 @@ collapsed into a single goodness, recklessness, personality, route, or ending sc
   catalogs on load.
 - Write atomically to a temporary file, validate, then replace the previous save. Keep
   one recoverable backup and a human-readable development dump.
-- Define checkpoints around start of day, safe end of day, and authored irreversible
-  consequences. Do not allow reload to erase a loss the narrative treats as persistent.
+- Maintain a chapter-start checkpoint, several rotating safe-state autosaves during a
+  playable day, and suspend/resume outside atomic sequences.
+- Disable new saves during dialogue, incidents, and pursuits. Allow the player to load
+  an earlier safe state deliberately and undo a consequence; never autosave immediately
+  after a loss in a way that traps the player there.
+- Add an unlocked Cinema Mode campaign policy that compresses routine play to an
+  approximately two-hour continuous run with no saving, suspension, or rewinding. Keep
+  its save namespace and menu explanation distinct from normal campaign play.
 - Add migrations from the first public playtest build onward, plus fixtures for old and
   malformed saves.
 
@@ -221,11 +229,18 @@ collapsed into a single goodness, recklessness, personality, route, or ending sc
   Blends must communicate changes without hiding immediate danger or interaction targets.
 - Provide collision, cart-width framing, shoulder swap, motion reduction, field-of-view,
   and sensitivity settings from the start of production.
+- Parameterize camera shake, chase compression, vertex jitter, texture warping,
+  dithering, and low-resolution presentation independently even while final
+  motion-comfort options remain open.
 - Treat the Chapter 1 wind-borne title transition as an authored sequence using the same
   camera and time-of-day systems, not a one-off replacement scene.
 
 ### 5.8 Graphics, environment, and performance
 
+- Treat `art-audio-direction-bible.md` as the canonical presentation target: ordinary
+  fictionalized Hangzhou technology-park morphology, strongly faceted low-poly assets,
+  reduced photographic surfaces, controlled PSX-like artifacts, crisp UI, poor public
+  night lighting, and cart-bulb working islands without neon.
 - Establish a blockout kit, collision conventions, scale reference, material library,
   lighting profiles, decal/residue system, and level-of-detail policy before bespoke art.
 - Separate static district geometry, dynamic props, interactables, crowd spawn/schedule
@@ -236,10 +251,14 @@ collapsed into a single goodness, recklessness, personality, route, or ending sc
   background crowds. Profile shadows, transparency, skinning, navigation, and draw calls
   on the target low-spec machine.
 - Create an asset manifest containing source, license, modification status, scale,
-  collision, LOD, and replacement intent. Kenney assets remain blockout material until
-  the project deliberately adopts or replaces them.
-- Choose performance budgets in Phase 0 after measuring target hardware; do not invent
-  frame, memory, or crowd-count promises without evidence.
+  collision, LOD, and replacement intent under
+  `../production/provenance-and-contributor-policy.md`. Kenney assets remain blockout
+  material until the project deliberately adopts or replaces them.
+- Measure budgets against a 2019-era Legion Y7000P-class laptop with an
+  i7-9700H-class CPU, GTX 1650, and 16 GB RAM. The provisional output target is
+  1920x1080 at a mandatory 60 FPS; the crowded Chapter 6 storm escape is the worst-case
+  benchmark. Derive memory, loading, crowd, shadow, transparency, and animation budgets
+  from profiling rather than guesswork.
 
 ### 5.9 Animation and interaction contacts
 
@@ -271,6 +290,9 @@ collapsed into a single goodness, recklessness, personality, route, or ending sc
   layers may be authored as feedback, not generic mood decoration.
 - Provide profiler captures, missing-event validation, voice limits, platform codecs,
   loudness targets, accessibility mixes, and a temporary-audio replacement register.
+- Support the canonical four voice layers: complete Chinese narrative performance,
+  intelligible semantic barks, restrained syllabic routine voices, and indistinct crowd
+  speech. Text localization remains separate from the single Chinese voice language.
 
 ### 5.11 Phone, UI, input, accessibility, and localization
 
@@ -280,13 +302,27 @@ collapsed into a single goodness, recklessness, personality, route, or ending sc
   repair-shop access. Notifications obey game time and known information.
 - Keep the HUD quiet: contextual interaction, held item/order state, and urgent physical
   constraints only. Put accounting details in the phone or end-of-day ledger.
-- Define action-based input for keyboard/mouse and controller, with rebinding, hold/toggle
-  alternatives, sensitivity, dead zones, and prompt-glyph switching.
-- Plan subtitles, speaker labels, scalable UI, contrast, color-independent cues, reduced
-  camera motion, audio-range controls, and pause behavior before content volume grows.
+- Define action-based keyboard and mouse input with complete gameplay and menu
+  rebinding, conflict detection, hold/toggle alternatives, sensitivity, inversion, and
+  synchronized prompt glyphs. Controller support is not part of the initial platform
+  commitment.
+- Preserve one fixed tuned experience. Accessibility assists do not change endings,
+  achievements, completion, or unlocks and must never be described as difficulty modes.
+- Subtitle every meaningful spoken line, identify speakers without color-only coding,
+  caption important non-speech cues with direction where relevant, and provide a visual
+  equivalent for every gameplay-critical audio cue.
+- Keep directional and state-assistance UI disabled by default and available through an
+  accessibility toggle. It may expose only information the protagonist could currently
+  perceive, never hidden patrol logic.
+- Provide separate master, dialogue, effects, ambience, music, and interface/phone mix
+  controls plus adjustable speech ducking.
+- Present a spoiler-light content notice before first play and keep it accessible from
+  the main menu, covering financial distress, threatened livelihood, enforcement, and
+  physical confrontation without listing character outcomes.
 - Store all player-facing text behind stable localization keys. Chinese is the source
-  language for script intent; translation must preserve role, region, and register rather
-  than flattening every speaker into standard formal speech.
+  and only voiced language. Simplified Chinese, English, Russian, and Japanese are the
+  planned text, UI, and subtitle targets. Translation must preserve role, region, and
+  register rather than flattening every speaker into standard formal speech.
 
 ### 5.12 Authoring, diagnostics, and content validation
 
@@ -375,7 +411,7 @@ not depend on concrete UI, FMOD event paths, imported meshes, or chapter scenes.
 | `CameraDirector.cs` | Retain and characterize | Camera collision, blends, shoulder framing, cart modes, interruption behavior, and aspect-ratio captures |
 | `SqueezeZone.cs` | Retain and characterize | Player/cart width behavior, crowd interaction, physics stability, and authored debug visualization |
 | `CrowdAgent3D.cs` | Reuse navigation ideas only | Deterministic destinations, pooling cost, role/schedule integration, and reaction ownership |
-| `Player3D.cs` | Mine locomotion values; replace as production actor | State-machine separation, cart contacts, controller support, animation and camera contracts |
+| `Player3D.cs` | Mine locomotion values; replace as production actor | State-machine separation, cart contacts, keyboard/mouse rebinding, animation and camera contracts |
 | `EscapeDemoCopy_01.tscn` | Isolate under prototypes | Production boot and campaign scenes have no dependency on it |
 | `AttackArea3D.cs` | Prototype-only | No dependency from production input or player actor |
 | `Officer3D.cs` | Prototype-only pursuit reference | Production enforcement uses patrol/observation/confirmation states and identifiable uniforms |
@@ -477,18 +513,16 @@ the rows it touches and supplies evidence across all applicable columns.
 
 ## 10. Decisions to Resolve Without Blocking the Blueprint
 
-- Target desktop hardware, resolution tiers, frame-time, memory, loading, and crowd
-  budgets after Phase 0 measurement.
+- Exact memory, loading, crowd, LOD, shadow, transparency, and animation budgets after
+  Phase 0 measurement on the confirmed target class.
 - Whether the C# solution/project files are generated locally or committed as canonical
   build inputs.
-- Supported controller platforms and whether driving uses the same mapping as walking.
-- Exact save-slot, autosave, and irreversible-checkpoint policy.
 - Whether the FMOD Studio source project is stored in this repository, Git LFS, or a
   separately versioned audio repository.
 - Final skeleton/animation source, motion-capture strategy, and root-motion policy.
-- Art target beyond blockout, including the replacement plan for Kenney assets.
+- Exact strength and exposed settings for motion reduction, vertex jitter, texture
+  warping, dithering, and camera compression.
 - District streaming needs after the first complete day proves actual scene size.
-- Localization targets beyond Simplified Chinese and the policy for regional speech.
 - Final tuning for freshness, patience, patrol timing, cart physics, economy, and crowds.
   These require playtest hypotheses and must not be locked by infrastructure defaults.
 

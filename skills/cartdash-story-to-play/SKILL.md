@@ -16,10 +16,15 @@ Read these files completely before translating a slice:
 2. `docs/story/story-foundation.md`
 3. `docs/story/playable-storyboard-v0.1.md`
 4. `docs/design/world-model-and-feedback-notes.md`
+5. `docs/design/art-audio-direction-bible.md`
+6. `docs/design/accessibility-replay-and-input-policy.md`
 
 If a source is missing, record the gap instead of inventing replacement canon. For an
 implementation plan, also inspect `project.godot`, the relevant scenes, prefabs, scripts,
-and current Git state.
+and current Git state. Read
+`docs/production/provenance-and-contributor-policy.md` when a slice introduces or
+changes photographs, recordings, external assets, contributors, credits, or generated
+material.
 
 ## Choose The Operation
 
