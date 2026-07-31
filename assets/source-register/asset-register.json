@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset_id": "asset-zero-procedural-visual-kit-v1",
+      "path": "scene/asset_zero/AssetZero.tscn",
+      "category": "procedural 3D scene, model kit, and shader",
+      "title": "Asset Zero street, vending tricycle, and protagonist proof",
+      "creator": "Cart Dash project (OpenAI Codex-assisted generation)",
+      "source": "Generated in-repository from Cart Dash canonical art direction; no external model, texture, map, photograph, or brand asset used",
+      "acquired_on": "2026-07-29",
+      "license": "Project-owned generated source pending maintainer release review",
+      "license_evidence": "Repository history and docs/production/asset-zero-evaluation.md",
+      "allowed_uses": "Cart Dash development, modification, internal capture, and review; public release requires approved status",
+      "attribution": "none currently required; final credit decision pending maintainer review",
+      "modifications": "Godot primitives assembled in C#; coarse flat-faceted shader with independently tunable jitter, color reduction, and dithering",
+      "privacy_review": "passed - fictional topology and signage; no real company, person, plate, badge, insignia, or security detail",
+      "ai_restrictions": "Codex generation used repository canon only; no private third-party source material used; owner review required before release",
+      "build_status": "review",
+      "owner": "Cart Dash project maintainer"
+    },
+    {
+      "asset_id": "asset-zero-procedural-ambience-v1",
+      "path": "scripts/asset_zero/AssetZeroAmbience.cs",
+      "category": "temporary synthesized ambience",
+      "title": "Asset Zero procedural cicada and distant traffic bed",
+      "creator": "Cart Dash project (OpenAI Codex-assisted generation)",
+      "source": "Generated at runtime from sine oscillators and seeded-independent noise; no samples or field recordings",
+      "acquired_on": "2026-07-29",
+      "license": "Project-owned generated source pending maintainer release review",
+      "license_evidence": "Repository history and docs/production/asset-zero-evaluation.md",
+      "allowed_uses": "Internal development and review only; must be replaced before release",
+      "attribution": "none currently required; final credit decision pending maintainer review",
+      "modifications": "Runtime procedural synthesis at 22.05 kHz with day and night parameter variants",
+      "privacy_review": "not applicable",
+      "ai_restrictions": "Codex generation used repository canon only; no voice, sample, or contributor recording used",
+      "build_status": "replacement-required",
+      "owner": "Cart Dash project maintainer"
+    }
+  ]
+}
