@@ -1,10 +1,12 @@
 # Cart Dash Development Infrastructure Blueprint
 
 Status: planning baseline  
-Last updated: 2026-07-29  
+Last updated: 2026-08-04
 Scope: infrastructure for gameplay, graphics, animation, audio, UI, persistence,
 authoring, testing, and production. This document does not set final balance values
 or replace an experience-slice contract.
+
+> **Clean-slate notice:** Section 2 records an earlier prototype repository snapshot from 2026-07-29. All prior demos, greybox scenes, gameplay/audio scaffolding scripts, tests, and placeholder assets have been removed so the project can restart cleanly from `docs/story/`, `docs/design/`, and the bare Godot 4.6 + C# + FMOD shell. Any references below to earlier scenes or scripts are historical planning context, not current dependencies.
 
 ## 1. Source Boundary
 

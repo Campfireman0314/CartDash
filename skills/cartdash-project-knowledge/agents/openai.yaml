@@ -1,4 +1,0 @@
-interface:
-  display_name: "Cart Dash Project Knowledge"
-  short_description: "Apply Cart Dash canonical creative and production rules"
-  default_prompt: "Use $cartdash-project-knowledge to check this Cart Dash proposal against the project's canonical direction."
