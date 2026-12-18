@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T12:26:01.632Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "023d82a4-2669-48b9-9dfa-c6ab7fa27a8f",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-morning-key-v2.png"
+  ],
+  "prompt": "Create a clean, ultra-readable high-angle axonometric / isometric 3D architectural level-design schematic map of ONE unified Hangzhou-inspired Chinese technology-park side-gate street in CartDash's rough flat-faceted low-poly muted palette (pale concrete #C5C1B8, dusty sidewalk tile #B7ADA0, matte asphalt #68676A, muted foliage, restrained color zone callouts — NOT sci-fi wireframe, NOT cute mobile diorama). Show ONE continuous connected street strip cleanly organized from left to right: TOP SIDE (CAMPUS EDGE) — repetitive pale concrete & glass corporate office bays, perimeter wall, side vehicle gate barrier + guard booth + tree partially shadowing gatepost camera, badge turnstiles, yellow exterior parcel lockers, shuttle stop, and corporate LED screen. CENTER ROAD — two-lane asphalt road clearly showing a curved dashed turning-radius arc where a black car entering the gate conflicts with queued pedestrians. BOTTOM SIDE (VENDOR SIDEWALK) — pale tiled sidewalk showing 3 subtly outlined unmarked candidate stall zones (Queue Tail Zone / Flat Competition Zone / Shutter Recess Zone), the Repair Shop + adjacent Empty Storefront, a visibly NARROW short escape alley immediately beside the Repair Shop (marked small-cart only), a wider cross-alley further down, and a construction-fenced escape fork at the far right edge. Use clean, minimal, crisp English architectural labels with thin leader lines so level designers and 3D modelers can read spatial clearances and escape routes at a glance. Strictly NO clutter, NO neon colors, NO real company names or maps.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\environment-pack\\env-street-spatial-schematic.png"
+  ]
+}

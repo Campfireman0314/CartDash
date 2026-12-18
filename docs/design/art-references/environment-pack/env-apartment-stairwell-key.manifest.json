@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T12:25:57.137Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "e65417aa-c7e8-4cc4-84ee-6222a8ef4fa9",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\hero-cart-key-v2.png",
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-morning-key-v2.png"
+  ],
+  "prompt": "Create a two-panel 3D indie game environment concept art sheet (left and right panels side-by-side) in the EXACT same rough coarse flat-faceted PSX low-poly style and chunky 64-128px nearest-neighbor dithered surface aesthetic as the reference images (low surface noise, bold quiet concrete/wall color planes so tight spatial clearances and story props stand out). LEFT PANEL — C01-S01 5 AM CRAMPED RENTAL ROOM: small tidy cheap Chinese working-class rental room under one dim cool overhead fluorescent tube; the protagonist's narrow old faded blue-grey electric tricycle from the reference is parked right against the exit door with an old helmet hanging on the handlebar and a folded reflective jacket on a plastic stool; tiny kitchen counter holds an enamel batter basin, egg tray, chopped greens, and unlabeled sauce bottles; mini fridge edge with a tiny white paper note. RIGHT PANEL — C01-S02 NARROW STAIRWELL & THRESHOLD: tight concrete apartment corridor turning a sharp corner toward a narrow door opening onto pale grey dawn outside; lower wall half scuffed dark from years of bike handlebars, an old kid's tricycle with a damp cloth parked at the corner squeezing clearance, dim dull yellow motion-sensor ceiling light — making it visually unmistakable that pushing a wide loaded cart through this bend is a tight physical squeeze. Strictly NO cozy warm bedroom glow, NO high-res textures, NO UI overlay, NO real brand logos.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\environment-pack\\env-apartment-stairwell-key.png"
+  ]
+}

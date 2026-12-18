@@ -120,7 +120,10 @@ cap, or content mandate. Each chapter's script and pacing tests own its current 
 a chapter may run shorter or longer when its playable dramatic structure needs the
 time. Do not cut necessary story or pad routine play to normalize chapter length. The
 standard campaign's total duration remains open until representative chapter builds
-have been paced. Important escape sequences normally target 1-3 minutes.
+have been paced. Connected surrounding chase-and-run district routes are designed to
+support at least 8 minutes of continuous pursuit, evasion, and cat-and-mouse gameplay
+(with individual chapter encounters pacing shorter or longer as their dramatic structure
+requires).
 
 ### 6.1 Controlled Randomness
 

@@ -20,5 +20,7 @@ An indie game project plotting street vendors tragedy.
 - [Art and audio direction bible](docs/design/art-audio-direction-bible.md)
 - [Art production spec & visual references](docs/design/art-spec.md)
 - [Character motion bible & key-pose sheets](docs/design/character-motion-bible.md)
+- [Environment visual language & chase-district maps](docs/design/environment-visual-language.md)
+- [Sound & voice bible (FMOD 2.03.x)](docs/design/sound-bible.md)
 - [Accessibility, replay, and input policy](docs/design/accessibility-replay-and-input-policy.md)
 - [Development infrastructure blueprint](docs/design/development-infrastructure-blueprint.md)

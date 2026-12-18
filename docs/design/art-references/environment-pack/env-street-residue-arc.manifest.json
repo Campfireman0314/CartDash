@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T12:26:18.775Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "953c6dd4-fb59-46d1-809e-fa26d2ec2f05",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-morning-key-v2.png",
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\street-storm-spatial-key.png"
+  ],
+  "prompt": "Create a three-panel horizontal environmental storytelling triptych (3 equal panels side-by-side showing the EXACT SAME camera angle of one Chinese technology-park side-gate street corner across time) in the EXACT same rough coarse flat-faceted PSX low-poly style and chunky 64-128px nearest-neighbor dithered surface aesthetic as the reference images. Keep the fixed pale concrete campus wall, gatepost, gate barrier, glass office building behind, roadside tree, and pale tiled sidewalk locked in the same composition across all 3 panels: PANEL 1 (CH1 MORNING BASELINE) — harsh hazy bright morning, clean quiet pale tiles with only faint old grease dots and white rope-rub rings on the tree trunk, no notices on the gatepost, open turning edge. PANEL 2 (CH4-5 PEAK FRICTION) — hot late afternoon/dusk, heavily deepened dark black wheel tracks, darker cooking oil patches on tiles, a small stamped white paper rectification notice pasted beside an older notice on the concrete gatepost, chipped plastic stool and scattered paper scraps near the curb, crowded wear. PANEL 3 (CH7 CLEARED DAYLIGHT) — ordinary clear bright morning, ALL vendor stalls completely gone, completely open empty sidewalk and clean turning lane with a sleek black corporate sedan smoothly turning through where queues used to stand — YET the ground does NOT reset: dark lingering oil stains, faded table-leg marks, fresh bright yellow no-parking road markings painted over the curb, and torn white adhesive paper scars remaining on the concrete gatepost. Clean thin minimal panel titles at top only (CH1 MORNING / CH4-5 FRICTION / CH7 CLEARED), zero melodramatic gloom in Panel 3 (ordinary bright daylight supplies the quiet chill). Strictly NO real logos or plates.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\environment-pack\\env-street-residue-arc.png"
+  ]
+}

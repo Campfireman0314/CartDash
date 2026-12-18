@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T12:42:17.681Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "a2faedd2-8b89-4c17-9f43-5f198327d92e",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\environment-pack\\env-street-spatial-schematic.png"
+  ],
+  "prompt": "Create a clean, high-readability high-angle axonometric / isometric 3D urban district level-design master map in the EXACT same rough flat-faceted low-poly muted architectural palette (pale concrete #C5C1B8, dusty tile #B7ADA0, matte asphalt #68676A, muted foliage, restrained non-neon zone tinting) as the reference street schematic. This expands the single mainline story street into a connected multi-street CHASE-AND-RUN DISTRICT designed for 8+ minutes of continuous electric-tricycle evasion and cat-and-mouse gameplay. Organize the district clearly around one central hero anchor with interconnected loops: (1) CENTER HERO — MAINLINE STORY STREET (Ring 0): highlighted subtly in warm pale sand, showing the tech-park side gate, vendor sidewalk, repair shop, and storefront where the mainline story unfolds. (2) NORTH-WEST & NORTH — TECH-PARK PERIMETER ARTERIAL & SHUTTLE FEEDER (wide fast two-lane roads, high exposure to marked enforcement trucks, bus bays, campus wall). (3) SOUTH & SOUTH-WEST — OLD SHUTTERED COMMERCIAL BACK-GRID & NARROW ALLEYS (dense tight 90-degree blocks, small-cart-only narrow squeeze alleys, shuttered hide-pockets where players cut motor/lights to break line-of-sight). (4) EAST — ELEVATED VIADUCT UNDERPASS & CANAL SERVICE ROAD (concrete bridge pillars breaking sightlines, ramps, wet flood-prone choke points). (5) SOUTH-EAST — CONSTRUCTION STAGING YARD & DETOUR LOOPS (corrugated green fencing, uneven ramps, risky shortcuts mixed with dead-end traps). Show clean thin white/yellow dashed loop arrows indicating interconnected multi-minute chase loops, truck-only wide arteries vs. small-cart narrow cuts, and clean crisp English architectural zone labels. Strictly NO neon sci-fi wireframe, NO real city or company names, NO clutter.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\environment-pack\\env-chase-district-map.png"
+  ]
+}

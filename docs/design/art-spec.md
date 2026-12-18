@@ -105,9 +105,9 @@ Draw plan-view swept paths with steering at both locks. Include rider elbows, bo
 3. C06-S05/11 storefront: hotpot cart clears the guides only with one side folded and a straight reverse; mirror grazes, wheel slips at sill. Later partial reopening or side gap admits at most a small cart or person with goods, not the wide replacement. Stored boxes consume actual space.
 4. C06-S06/08: scattered boards and stopped traffic remove the fried-rice cart's turning length. Auntie's loaded tail needs clearance to swing, even with the nose straight. Draw the space a helper occupies as well as what they move.
 
-## 5. One evolving street
+## 5. Mainline story street & 8+ minute chase-and-run district
 
-**CANON** — One connected park-edge street sized for credible **1–3 minute escape routes**. Street length, exact topology, travel speed and building dimensions are **OPEN**. Time routes with a loaded cart and real turns before setting distances. Background blocks do not promise an explorable city.
+**CANON** — **One hero evolving mainline story street** (where the main cast, pitches, Repair Shop, Empty Storefront, and persistent Ch1→Ch7 residue live) embedded inside a **connected multi-street surrounding chase-and-run district** sized to support **at least 8 minutes of continuous pursuit, evasion, and cat-and-mouse gameplay** (CartDash's second core gameplay pillar alongside street-food trading). Exact district footprint, route lengths, travel speeds and building dimensions are **OPEN**; time interconnected Ring 0 / Ring 1 / Ring 2 chase loops with a loaded cart and real turns before locking distances. Distant horizon blocks beyond the bounded district do not promise an open-world city. See [Environment Visual Language](environment-visual-language.md) and [Chase-and-Run District Master Map](art-references/environment-pack/env-chase-district-map.png).
 
 ### Landmark checklist — PROPOSAL placement
 

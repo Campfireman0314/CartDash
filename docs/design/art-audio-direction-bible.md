@@ -56,8 +56,11 @@ the production provenance and privacy policy.
   familiar partly because many such parks look interchangeable.
 - Use dynamic LOD where evidence shows it is needed, with controlled transitions.
   Short fog distance and abrupt LOD popping are not part of the desired style.
-- Keep the one evolving street large enough to support credible 1-3 minute escape
-  routes, but do not turn distant scenery into an explorable city promise.
+- Build **one hero evolving mainline story street** embedded inside a connected
+  surrounding urban chase-and-run district large enough to support **at least 8 minutes
+  of continuous pursuit, evasion, and cat-and-mouse gameplay** (the game's second core
+  mechanism alongside street-food trading). Beyond the bounded chase district, do not
+  turn distant horizon scenery into an open-world city promise.
 
 ### 3.2 Surfaces
 

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T12:25:53.235Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "7d7b1540-4590-4dd0-9975-8d40be0b7aaf",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-morning-key-v2.png"
+  ],
+  "prompt": "Create a focused 3D indie game environment keyframe in the EXACT same rough coarse flat-faceted PSX low-poly style and chunky 64-128px nearest-neighbor dithered surface aesthetic as the reference street image (quiet broad pale concrete and tile planes, minimal micro-noise). Subject: eye-level street view looking directly at two adjacent roadside units on the vendor side of the Hangzhou tech-park street in harsh summer daylight. LEFT UNIT — ROADSIDE REPAIR SHOP: weathered metal roller shutter raised halfway up, three mismatched black tricycle tires leaning beside the door frame, dark rubber tire-turn tracks worn onto the pale concrete threshold, simple workbench inside with hanging black controller boxes and battery wires on the wall, and a very narrow dark short alley gap squeezing right beside the left edge of the building (wide enough for only a narrow cart). RIGHT UNIT — ADJACENT EMPTY STOREFRONT (Ch5-7): metal roller shutter stopped awkwardly at waist-to-shoulder height, rough bare concrete interior floor with old equipment bolt holes, exposed ceiling wire, raw circular exhaust duct hole cut in the back wall, six folded plastic tables stacked dusty inside, and a simple taped red-or-white paper rental sign beside the doorway. Strictly NO cyberpunk neon, NO cozy indie shop charm, NO real phone numbers or readable logos, NO UI.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\environment-pack\\env-repair-storefront-key.png"
+  ]
+}
