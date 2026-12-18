@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T11:56:46.305Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "115560e7-b329-4159-808f-13729e3728a9",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\named-cast-full-sheet.png"
+  ],
+  "prompt": "Create a two-row 3D game character emotional movement key-pose animation sheet in the EXACT same rough coarse flat-faceted PSX low-poly style, chunky 64-128px nearest-neighbor dithered textures, and raw planar faces on a plain pale concrete backdrop as the reference sheet. TOP ROW — Fried-Rice Husband & Wife (\"Paired Counter-Rhythm: Yielding Arc vs. Clipped Precision\"), 3 paired interaction key-poses left-to-right: (1) Everyday sync: Husband (grey-green tee, charcoal apron) tossing wok with soft relaxed elbows beside Wife (indigo overshirt, ochre pocket apron) upright and briskly clipping colored plastic clips onto kraft bags while checking phone; (2) Ch6 Seizure Yield (\"算了\"): Husband visibly releasing his hands from the cart handlebar and stepping half-back with dropped shoulders to shield Wife, while Wife lunges sharply forward yanking a paper ledger and cash box out; (3) Ch6 Wet Rescue Handoff: soaked Wife locking a damp cardboard bag-box tightly under her chin with both forearms as Husband reaches with wet sleeves to steady the load. BOTTOM ROW — Egg-Pancake Uncle (faded stone polo, narrow brown apron, \"Coiled Compression -> Ugly Off-Balance Break -> Hollow Slump\"), 4 full-body poses left-to-right: (1) tight elbows pinned to ribs, freezing mid-wipe with cloth on counter while eyes/head turn slightly sideways listening; (2) small controlled fingertip nudge sliding a wooden price sign half an inch forward; (3) Ch5 ugly uncoordinated rage: kicking violently at a jammed tricycle kickstand while losing balance sideways as the handlebar kicks back into his hip; (4) Ch7 hollow slumped crouch on concrete quietly unbolting parts off his cart. Emphasize grounded emotional body language and weight transfer. Minimal clean labels only, zero villain caricature.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\motion-sheets\\motion-friedrice-uncle-arc.png"
+  ]
+}

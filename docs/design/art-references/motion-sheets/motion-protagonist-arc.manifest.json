@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T11:56:34.070Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "e7ce59b7-c6e3-4af4-a0a7-9394570320d3",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\cast-silhouette-uniforms-key-v2.png",
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\hero-cart-key-v2.png"
+  ],
+  "prompt": "Create a 3D game character animation key-pose strip sheet for the 21-year-old Protagonist (leftmost character in faded dark-teal reflective-stripe delivery windbreaker, ordinary short dark hair, worn jeans, flat trainers) in the EXACT same rough coarse flat-faceted PSX low-poly style, chunky 64-128px nearest-neighbor dithered textures, and raw simplified planar face on a clean pale concrete backdrop as the reference images. Show 5 clearly spaced full-body sequential action key-poses left-to-right capturing his emotional movement tone (\"Suppressed Endurance & Working-Body Economy\"): (1) 5 AM FATIGUE: slightly rounded shoulders, wiping wet palm against trouser thigh after prep, head tilted slightly down; (2) HEAVY CART PUSH: weight dropped low into hips, knees bent, torso leaning sharply forward straining to push the narrow blue-grey tricycle handlebar through a tight threshold; (3) WORKING RHYTHM & ALERT GLANCE: compact economical wrist motion flipping egg pancake with metal scraper while eyes/head flick sideways toward the street junction; (4) CH6 RAIN PACK-UP: wet darkened jacket, hunched tight over the cart clamping down the hot griddle lid with both hands in sudden rain; (5) CH7 QUIET AFTERMATH: slow heavy flat-footed crouch sorting remaining eggs on concrete floor, shoulders low and still. Emphasize crystal-clear center-of-gravity lines, silhouette readability, hand-to-prop contact, and naturalistic weight shift for complex animation. Minimal clean panel labels only, zero anime poses, zero exaggerated cartoon squash-and-stretch.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\motion-sheets\\motion-protagonist-arc.png"
+  ]
+}

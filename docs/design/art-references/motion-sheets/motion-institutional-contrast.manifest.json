@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T11:56:48.178Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "0821934f-c938-490f-ae7d-6238d7219c08",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\named-cast-full-sheet.png",
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\institutional-crowd-sheet.png"
+  ],
+  "prompt": "Create a two-row 3D game character movement-tone contrast sheet in the EXACT same rough coarse flat-faceted PSX low-poly style, chunky 64-128px nearest-neighbor dithered textures, and raw planar faces on a plain pale concrete backdrop as the reference sheets. TOP ROW — Repair Shop Owner (rolled olive coveralls, blackened hands, \"Grounded Gravity & Ear-Before-Eye Mechanics\"), 3 full-body poses left-to-right: (1) deep stable flat-footed Asian squat, head cocked slightly sideways listening to a spinning tricycle wheel while blocking the tire with his shoe toe; (2) wiping blackened palms calmly down his coverall thighs while inspecting a frame weld; (3) heavy controlled two-handed lift hefting a boxy electric battery pack close to his torso. BOTTOM ROW — Institutional Procedural Counter-Tone (visually contrasting unburdened upright symmetry against the vendors' loaded strain), 4 poses left-to-right: (1) Tech-Park Security Guard (fluorescent-yellow/navy jacket + cap) leaning one arm briskly out to wave queued people clear of a turning lane; (2) Urban-Management Officer (sky-blue shirt, navy trousers) walking forward in a steady, even-cadence upright stride with shoulders level, one hand holding a shoulder radio — ordinary unhurried working posture, NOT monstrous or robotic; (3) Urban-Management Officer standing square and calm holding a phone at chest level photographing a cleared street corner; (4) Two officers in coordinated steady bent-knee lift strapping/loading a confiscated vendor cart frame onto a flatbed. Strictly NO real badges/crests, minimal clean labels only.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\motion-sheets\\motion-institutional-contrast.png"
+  ]
+}

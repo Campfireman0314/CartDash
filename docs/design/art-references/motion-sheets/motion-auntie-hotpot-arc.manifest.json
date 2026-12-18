@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T11:56:36.185Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "75fe73ca-6695-41b0-b73b-92b11d35ba11",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\cast-silhouette-uniforms-key-v2.png"
+  ],
+  "prompt": "Create a two-row 3D game character emotional movement key-pose animation sheet in the EXACT same rough coarse flat-faceted PSX low-poly style, chunky 64-128px nearest-neighbor dithered textures, and raw planar faces on a plain pale concrete backdrop as the reference sheet. TOP ROW — Meat-Egg-Burger Auntie (stained cream apron over faded brick shirt, tied hair, \"Momentum-First Care & Fierce Urgency\"), 4 full-body action poses left-to-right: (1) wide planted stance pressing burger mold with one hand while her foot already steps out mid-turn shouting across the queue; (2) brisk warm forward lean extending a paper bag with tongs to a customer; (3) Ch5-6 fierce low-center crouch clamping a hot metal lid and cinching a strap tight across a cart frame; (4) desperate braced stance gripping a wet cart handlebar with both hands, knees locked, leaning weight back. BOTTOM ROW — Hotpot Boss (plum short-sleeve shirt, pale towel on shoulder, \"Elastic Street Pivot -> Cramped Indoor Weight\"), 4 full-body poses left-to-right: (1) agile loose torso-twist greeting someone forward while gesturing back over his shoulder to family; (2) relaxed open-chest slouch seated on a low red plastic stool holding an empty disposable cup, eyes casually tracking the street (fake diner cover); (3) awkward cramped stoop hauling one end of a folding table edge under a half-open shutter; (4) Ch7 dust-masked crouch scraping wall plaster beside stacked tables, shoulders heavier and less elastic. Emphasize grounded weight, spine curve, and readable silhouettes for complex animation. Minimal clean labels only, zero cartoon exaggeration.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\motion-sheets\\motion-auntie-hotpot-arc.png"
+  ]
+}
