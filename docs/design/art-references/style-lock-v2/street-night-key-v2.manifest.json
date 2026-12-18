@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:35:07.178Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "6c4dfb92-d3d9-409e-878e-8d71c03c9edb",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\street-night-key.png"
+  ],
+  "prompt": "Restyle and revise this 3D indie game night keyframe to be noticeably ROUGHER, COARSER, and LOWER IN SURFACE DETAIL so silhouette, lighting contrast, motion, and story dominate over texture detail. Keep the same humid summer night Chinese tech-park street composition (blue-white striped hotpot tarpaulin awning with bare warm hanging bulbs and plastic stools/tables on the left, smaller vendor carts down the sidewalk, dark poorly-lit asphalt road on the right, overtime-lit glass corporate building and LED screen in the cold background). Specific changes: (1) Significantly simplify geometry into chunkier flat-shaded low-poly facets and strip away busy surface grime, fine pavement reflections, detailed clothing folds, and wispy photographic steam — replace with coarse low-resolution nearest-neighbor dithered textures (64-128px PSX feel), bold reduced color banding, blocky stylized rising steam puffs, and a mostly dry matte dark asphalt road (save wet puddle reflections for storm scenes). (2) Replace the foreground white-shirted shoulder-bag observer with our 21-year-old protagonist seen over-the-shoulder in a faded dark-teal delivery jacket with a dull reflective band. (3) Simplify the corporate LED screen from a crisp blue bar chart into a stark, low-res muted public slogan screen with minimal abstract banner blocks. (4) Keep stark documentary contrast between cold dark empty street and warm practical bare-bulb working islands; zero cyberpunk neon, zero glossy bloom, zero UI.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-night-key-v2.png"
+  ]
+}

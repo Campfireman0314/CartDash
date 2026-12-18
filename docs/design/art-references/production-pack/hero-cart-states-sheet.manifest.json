@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:40:51.148Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "68689738-1224-4ea4-8cc2-4bc14ebc79de",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\hero-cart-key-v2.png"
+  ],
+  "prompt": "Create a clean 3D game asset state-progression reference sheet in the EXACT same rough coarse flat-faceted PSX low-poly style and chunky 64-128px nearest-neighbor dithered texture roughness as the reference hero electric tricycle sheet (faded municipal blue-grey paint with localized wear chips, NO post-apocalyptic all-over orange rust, neutral pale grey-concrete studio backdrop). Show 4 clearly arranged side-by-side / 2x2 panels of 3/4 views illustrating gameplay & story vehicle states: (1) DAY 1 BASE NARROW CART: clean starting griddle, basic load, narrow blue-grey chassis, bare work bulb off; (2) HEAVY LOADED & NIGHT WORK STATE: full egg crate strapped at rear, stacked kraft paper bags, noticeably compressed/sagging rear suspension, bare hanging LED bulb glowing warm; (3) REPAIR SHOP PHYSICAL SWAPS: two sub-views — (a) narrow cart fitted with a fresh black rear tire + heavier under-seat battery block, and (b) the WIDE SECOND-HAND TRICYCLE alternative with wider cargo bed, folding side work-board, and faded torn-off paint mark on side panel (no fancy canopy); (4) CH5-6 WORN, DAMAGED & WET PACKED STATE: scuffed fender/scraped handlebar, griddle lid clamped down with double-threaded straps, dim flickering low-voltage bulb, dark wet rainwater sheen on box and frame. Keep text labels ultra-short and clean. Strictly NO glossy surfaces, NO cartoon style, NO real logos.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\hero-cart-states-sheet.png"
+  ]
+}

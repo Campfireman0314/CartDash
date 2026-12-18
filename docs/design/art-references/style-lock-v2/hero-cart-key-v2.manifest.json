@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:35:05.430Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "67c404ca-e956-4ca2-ae8f-76b927eb9a20",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\hero-cart-key.png"
+  ],
+  "prompt": "Restyle and simplify this 3D game asset turnaround sheet of the protagonist's narrow old electric three-wheel egg-pancake vending tricycle to be noticeably ROUGHER, COARSER, and MUCH LOWER IN SURFACE DETAIL. Keep the neutral pale concrete studio backdrop and the clear 3/4 hero view, side profile, rear 3/4 view, and small removable cooking-prop lineup (griddle, gas cylinder, white batter bucket, oil bottle, metal scraper, kraft paper bags, plastic stool). Specific changes: (1) REMOVE all busy post-apocalyptic all-over orange rust mottling and intricate micro-grime! Instead paint the chassis in faded, flat, chipped municipal blue-grey metal with only broad, low-resolution localized wear patches, a few dark weld seams, and simple axle grease. (2) Significantly coarsen the 3D geometry into bolder flat-shaded low-poly facets and use noticeably lower-resolution nearest-neighbor dithered textures (64-128px PSX aesthetic, clean broad color blocks so functional parts read instantaneously in motion). (3) Keep the cooking surface relatively clean for day-1 start; keep the scuffed repurposed insulated delivery box, bare warm hanging LED bulb on bent wire pole, under-seat battery box, and handlebar phone bracket. (4) REMOVE the bottom wireframe/texture-atlas/canopy-upgrade clutter and keep the sheet clean, focused purely on the rough low-poly turnaround views and key modular parts. Strictly NO shiny new surfaces, NO post-apocalyptic rust overload, NO cute cartoon proportions, NO real logos.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\hero-cart-key-v2.png"
+  ]
+}

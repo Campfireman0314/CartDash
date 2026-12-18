@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "operation": "generate",
+  "createdAt": "2026-12-18T08:34:06.866Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1
+  },
+  "requestId": "464a50e7-823b-445a-adfe-973eda66fc7f",
+  "prompt": "3D game asset concept turnaround sheet in coarse flat-faceted PSX low-poly style inspired by Obsessed: Trace, showing the protagonist's battered narrow old electric three-wheel street-vending tricycle on a clean neutral pale grey-concrete studio backdrop. Main large 3/4 front-right view plus smaller side profile and rear 3/4 views. Details: narrow weathered dark-blue-grey rusted iron tricycle frame with patched welds and slightly worn rear tires, handlebars with a cracked phone clipped into an old delivery navigation bracket, a repurposed scuffed insulated food-delivery box strapped into the cargo bed, a compact flat iron egg-pancake griddle mounted over a small gas burner, a white plastic batter bucket, oil bottle, metal scraper/spatula, stack of paper bags, plastic stool tucked under, and a bare warm LED work-bulb hanging from a bent metal wire pole. Visual style: deliberately coarse flat-faceted low-poly 3D mesh aesthetic, simplified dithered photo-derived material patches showing grease, rust, packing tape, and wear. Clear mechanical readability of tires, battery box under seat, frame, and removable cooking props for gameplay upgrades and damage. Strictly NO cute stylized cartoon proportions, NO shiny clean brand-new surfaces, NO real delivery brand logos or text.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\hero-cart-key.png"
+  ]
+}

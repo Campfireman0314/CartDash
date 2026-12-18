@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "operation": "generate",
+  "createdAt": "2026-12-18T08:33:56.036Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1
+  },
+  "requestId": "bb12c360-bfb3-465e-b1be-b59e9580f5aa",
+  "prompt": "3D game character lineup and proportion concept sheet in coarse flat-faceted PSX low-poly style inspired by Obsessed: Trace, five characters standing side-by-side at full body on a neutral pale concrete backdrop with subtle height reference lines. Grounded realistic-lean human proportions with clear articulated arms, hands, shoulders, knees, and clothing layers ready for complex realistic animation (NOT chibi, NOT blocky stump limbs). Left to right: (1) 21-year-old protagonist in a faded repurposed fictional dark-teal delivery windbreaker jacket, plain tee, worn jeans, sneakers, slightly tired practical stance; (2) 40s Dongbei Meat-Egg-Burger Auntie in a practical oil-stained cotton apron over a summer short-sleeve shirt, tied-back hair, sturdy decisive posture holding metal tongs; (3) 40s Hotpot Boss in a casual short-sleeve collared shirt with a small work towel draped on his shoulder, agile street-smart stance; (4) Tech-Park Security Guard wearing a clearly fictional fluorescent-yellow and navy reflective traffic-style jacket over dark trousers and cap; (5) Urban-Management Enforcement Officer wearing a clearly distinct fictionalized official-style sky-blue short-sleeve uniform shirt and navy trousers with plain belt (no real badges, emblems, or insignia). Visual style: coarse flat-faceted low-poly 3D characters, readable simplified faceted faces without hyper-real pores, reduced dithered broad fabric wear patches, muted everyday color palette. Strictly NO anime, NO cute mobile low-poly, NO exaggerated villain caricatures, NO real logos or insignia.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\cast-silhouette-uniforms-key.png"
+  ]
+}

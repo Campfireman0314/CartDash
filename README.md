@@ -18,5 +18,6 @@ An indie game project plotting street vendors tragedy.
 
 - [World model and feedback notes](docs/design/world-model-and-feedback-notes.md)
 - [Art and audio direction bible](docs/design/art-audio-direction-bible.md)
+- [Art production spec & visual references](docs/design/art-spec.md)
 - [Accessibility, replay, and input policy](docs/design/accessibility-replay-and-input-policy.md)
 - [Development infrastructure blueprint](docs/design/development-infrastructure-blueprint.md)

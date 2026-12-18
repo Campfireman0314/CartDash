@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:35:04.244Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "ce96f1ff-26a2-4b26-92ac-06a7ef07c12c",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\cast-silhouette-uniforms-key.png"
+  ],
+  "prompt": "Restyle and simplify this 5-character 3D game lineup sheet to be noticeably ROUGHER, COARSER, and LOWER IN SURFACE DETAIL so body posture, silhouette, uniform readability, and animation-ready limb motion take center stage. Keep the exact five characters side-by-side on a plain flat pale-concrete backdrop with grounded realistic-lean adult proportions and clearly articulated shoulders, elbows, wrists, open/gripping hands, hips, and knees (ready for complex animation — NOT chibi, NOT blocky stump limbs). Specific changes: (1) Significantly coarsen the low-poly mesh into chunkier, starker flat-shaded polygonal facets across bodies, clothing, and heads. (2) Strip away fine fabric folds, intricate pocket stitching, high-res apron splatter noise, and detailed facial/hair rendering — replace with low-resolution nearest-neighbor dithered textures (64-128px PSX / Obsessed: Trace feel), broad flat muted color planes, minimal simplified planar faces (raw low-poly nose/brow/shadow planes with minimal painted eyes, no anime features). (3) Fix the leftmost 21-year-old protagonist's hair from spiky anime hair to a plain, ordinary short-cropped everyday Chinese haircut; keep his faded teal reflective-stripe delivery windbreaker, plain tee, worn jeans, and practical slightly tired stance. (4) Keep strong instant silhouette/color separation across all five: Protagonist, Meat-Egg-Burger Auntie in plain stained apron holding tongs, Hotpot Boss with shoulder towel, Park Security Guard in bold fluorescent-yellow and navy reflective traffic jacket + cap, and Urban-Management Officer in sky-blue shirt + navy trousers (no real badges/insignia). Remove the cluttered height ruler and text captions at the bottom so the raw silhouettes stand clean.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\cast-silhouette-uniforms-key-v2.png"
+  ]
+}

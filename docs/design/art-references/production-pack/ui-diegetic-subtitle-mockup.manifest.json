@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:40:29.841Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "d3cb535d-7b9a-420c-b458-22c66b5612a0",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-night-key-v2.png"
+  ],
+  "prompt": "Using this exact rough coarse flat-faceted PSX low-poly night street game screenshot as the live 3D game background unchanged, overlay a restrained, production-grade PC game UI and subtitle mockup in CartDash's diegetic cheap-print / sticker / masking-tape visual language. Requirements: (1) Keep the center 75% of the screen completely open and uncluttered so the 3D world and character motion dominate; NO minimap, NO health bar, NO personality meter, NO route/morality progress bar. (2) Bottom-center: a crisp, high-contrast native-resolution dark semi-opaque paper-strip subtitle bar (taped subtly at two corners) displaying clean, sharp, perfectly legible Simplified Chinese dialogue with speaker name: 「肉蛋堡大妈：宝贝，把带子扣上！右边那条还能走吗？」 and a small clean accessibility audio-caption tag directly above or beside it: 「[远处对讲机杂音]」. (3) Top-left corner: one small restrained taped cheap-paper slip showing simple grounded workday notes (e.g. a tiny hand-noted cash/stock slip with minimal clean icons, no glowing sci-fi HUD). (4) One small crisp in-world interaction prompt positioned cleanly near a foreground cart: a small white sticker-style keycap 「[E] 扣紧锅盖」. Contrast the rough 64-128px low-res 3D world sharply against crisp, clean native-resolution Chinese UI typography. Strictly NO messy overlapping panels, NO RPG stat clutter, NO neon UI.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\ui-diegetic-subtitle-mockup.png"
+  ]
+}

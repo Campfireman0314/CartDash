@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "operation": "generate",
+  "createdAt": "2026-12-18T08:34:01.434Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1
+  },
+  "requestId": "1ff82675-4bb1-4c17-8af8-5c57dfa90622",
+  "prompt": "Over-the-shoulder third-person 3D indie game screenshot concept art in coarse flat-faceted PSX low-poly style inspired by Obsessed: Trace. Setting: the same Chinese technology-park side-gate street at humid summer night around 9:30 PM. Poorly lit public street with dim distant streetlights; glass office building behind the campus wall still has lit overtime windows and an active glowing corporate LED information screen near the gate. Along the pale tiled sidewalk, street vendor carts create vivid local warm working islands using bare hanging LED bulbs: a large family hotpot stall with blue-white striped tarpaulin awning and nine low folding plastic tables and stools filled with overtime tech workers, next to smaller egg-pancake and fried-rice tricycles. Thin cooking smoke and steam rise visibly through the warm pools of hanging bulb light; greasy patches and discarded paper bags litter the sidewalk edge. Visual style: deliberately coarse low-poly 3D geometry with visible flat facets, reduced-resolution dithered textures derived from real materials, low color precision, stark contrast between dark cold low-saturation corporate street and practical warm bare-bulb vendor islands. Grounded, slightly uncanny, documentary atmosphere. Strictly NO cyberpunk neon pink/cyan lighting, NO cozy fantasy warm bloom, NO cute mobile low-poly, NO real logos or readable text, NO UI overlay.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\street-night-key.png"
+  ]
+}

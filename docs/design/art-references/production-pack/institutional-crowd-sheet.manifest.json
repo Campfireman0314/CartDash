@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:39:50.887Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "7985cb64-3e34-4425-93a7-c4662a1454cb",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\cast-silhouette-uniforms-key-v2.png"
+  ],
+  "prompt": "Create a 3D game reference sheet of institutional uniforms, marked vehicles, and modular tech-park street crowd in the EXACT same rough coarse flat-faceted PSX low-poly style, chunky 64-128px nearest-neighbor dithered surfaces, raw simplified planar faces, and grounded realistic-lean articulated proportions on the same plain pale-concrete studio backdrop as the reference image. Top row — three clearly distinct fictionalized institutional roles with their vehicle silhouettes (strictly NO real badges, emblems, Chinese government crests, or real license plates): (1) Tech-Park Security Guard in fluorescent-yellow & navy reflective traffic jacket + navy cap; (2) Urban-Management Enforcement Officer in sky-blue short-sleeve uniform shirt + navy trousers + radio, beside a small 3/4 view of a clearly marked fictional white-and-blue flatbed enforcement truck with tie-down bed; (3) Public-Order Police Officer in a visually distinct dark ink-blue jacket with slate shoulder yoke + structured dark cap (NO fluorescent bands, NO sky-blue shirt) beside a small 3/4 view of a distinct fictional white-and-dark-navy patrol car. Bottom row — four modular Hangzhou tech-park street crowd archetypes: office worker wearing badge lanyard + backpack, overtime worker holding file envelope/phone, active food-delivery rider in fictional ochre-yellow jacket + helmet beside an electric scooter with delivery box, and campus street cleaner in simple work vest holding broom. Keep surfaces rough and quiet so silhouette and color blocks read instantly at distance. NO text clutter.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\institutional-crowd-sheet.png"
+  ]
+}

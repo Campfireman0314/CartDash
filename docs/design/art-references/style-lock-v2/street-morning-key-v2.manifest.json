@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:35:07.132Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "d5d4c271-6ed0-4481-88f6-27df2b8e8fac",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\street-morning-key.png"
+  ],
+  "prompt": "Restyle and revise this 3D indie game concept keyframe to be noticeably ROUGHER, COARSER, and LOWER IN SURFACE DETAIL so the viewer focuses on human posture, motion, and spatial story rather than texture detail. Keep the same Hangzhou Chinese tech-park side-gate morning layout (pale corporate office building behind wall, gate barrier, guard booth, yellow parcel lockers, half-open repair shop shutter with spare tires on the right, tiled sidewalk, three vendor stalls with a morning queue). Specific changes: (1) Significantly reduce polygon smoothness and strip away fine surface noise, leaf speckles, rust mottling, and tile cracks — use stark, chunky flat-shaded low-poly geometry with noticeably coarser low-resolution nearest-neighbor pixelated/dithered textures (64-128px PSX feel), broad flat muted color planes, and simplified planar faces. (2) Replace the white-shirted backpack commuter in the foreground with our 21-year-old protagonist from over-the-shoulder view wearing a faded dark-teal delivery windbreaker with a pale reflective stripe, plain trousers, pushing a narrow faded blue-grey old electric vending tricycle with a scuffed insulated delivery box. (3) Change the guard inside the booth to wear a fluorescent-yellow and navy reflective traffic jacket. (4) Keep harsh, slightly hazy hot morning daylight with strong simple shadow shapes; zero fine painterly detail, zero neon, zero cute mobile look, zero real logos or UI.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-morning-key-v2.png"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:40:02.761Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "high"
+  },
+  "requestId": "18ec676b-7143-49e6-a000-fe6647debeda",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\cast-silhouette-uniforms-key-v2.png"
+  ],
+  "prompt": "Create a full-body 3D game character lineup sheet of the remaining six named CartDash characters in the EXACT same rough coarse flat-faceted PSX low-poly style, chunky 64-128px nearest-neighbor dithered textures, raw simplified planar faces with minimal blocky eyes/brows, and grounded realistic-lean articulated adult proportions (ready for complex animation, clear wrists/hands/elbows/knees, NOT chibi, NOT anime) on the same plain flat pale-concrete studio backdrop as the reference image. Arrange 6 characters left-to-right standing full body: (1) Female Protagonist (21yo, practical low ponytail, same faded dark-teal delivery windbreaker with dull silver reflective stripe, plain tee, worn jeans, flat trainers, holding insulated delivery strap); (2) Fried-Rice Husband (relaxed shoulders, muted grey-green tee, charcoal work apron, holding metal wok spatula); (3) Fried-Rice Wife (upright brisk posture, short indigo overshirt, ochre pocket apron, holding a kraft paper bag clipped with colored plastic clips and a phone); (4) Egg-Pancake Uncle (compact tense posture, close elbows, faded stone-grey polo shirt, narrow brown apron, holding metal griddle scraper — ordinary tired working man, NOT villain caricature); (5) Repair Shop Owner (rolled olive-grey coveralls, blackened palms/cuffs, leaning slightly beside a spare tricycle tire); (6) Hotpot Family Representative — Younger Brother (forward-leaning practical build, rolled slate-blue work sleeves, tan work trousers, holding a yellow tape measure). Plain uncluttered background, NO text captions or height rulers, NO real brand logos.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\named-cast-full-sheet.png"
+  ]
+}

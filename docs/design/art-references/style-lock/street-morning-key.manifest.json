@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "operation": "generate",
+  "createdAt": "2026-12-18T08:33:58.011Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1
+  },
+  "requestId": "3ef07bed-4a9e-4d9d-86ab-aa8a5e1c85fe",
+  "prompt": "Over-the-shoulder third-person 3D indie game screenshot concept art in coarse flat-faceted PSX low-poly style inspired by Obsessed: Trace. Setting: an ordinary Chinese technology-park side-gate street in Hangzhou on a hot, hazy summer morning around 7:30 AM. Pale concrete corporate campus walls, repetitive glass office facade in the background, vehicle gate barrier, small guard booth, exterior parcel delivery lockers, pale tiled pedestrian sidewalk, weathered asphalt road, a small roadside electric-bike repair shop with half-open metal roller shutter and spare tires leaning outside. Along the curb near the gate, three weathered street-vendor tricycles are setting up (an egg-pancake small old electric tricycle in the foreground, a meat-egg-burger cart with a short morning queue of office workers wearing lanyards and a delivery rider, and a fried-rice cart). Visual style: deliberately coarse low-poly 3D geometry with clearly visible flat facets, simplified dithered textures derived from real urban materials (concrete, asphalt, stained tarpaulin, painted rusted metal, plastic stools), restrained low color depth, subtle dithering, harsh bright slightly polluted summer daylight, pale low-saturation architecture contrasted with muted heterogeneous patched vendor carts. Grounded everyday realism with subtle uncanny stiffness. Strictly NO neon cyberpunk lighting, NO cute mobile-game stylized low-poly, NO anime look, NO real company logos or readable license plates, NO UI overlay.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock\\street-morning-key.png"
+  ]
+}

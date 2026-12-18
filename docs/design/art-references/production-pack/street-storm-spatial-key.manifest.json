@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "operation": "edit",
+  "createdAt": "2026-12-18T10:40:14.506Z",
+  "provider": "openai-compatible",
+  "baseUrl": "http://10.219.86.36:8080",
+  "options": {
+    "model": "gpt-image-2",
+    "size": "1536x1024",
+    "quality": "medium",
+    "format": "png",
+    "background": "auto",
+    "moderation": "auto",
+    "count": 1,
+    "inputFidelity": "low"
+  },
+  "requestId": "08c62534-4269-488a-bac8-d2a8755f4b08",
+  "sources": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-night-key-v2.png",
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\style-lock-v2\\street-morning-key-v2.png"
+  ],
+  "prompt": "Create a Chapter 6 Concentrated Cleanup storm escape 3D game concept keyframe set on the SAME Chinese technology-park side-gate street and in the EXACT same rough coarse flat-faceted PSX low-poly style and chunky 64-128px nearest-neighbor dithered surface aesthetic as the two reference images (street-night-key-v2 and street-morning-key-v2). Scene: heavy sudden summer rain at night (strictly NO theatrical lightning bolts or dramatic storm fantasy!). Darkened wet sidewalk tiles and wet asphalt road catching broken warm reflections from dim cart bulbs and a pale reflection in a roadside puddle from the distant corporate LED screen; diagonal rough rain streaks; thin steam rising off wet warm pavement near a shut-down stove. On the left, the blue-white striped hotpot tarpaulin awning is half-torn/collapsed in the rain with three abandoned plastic folding tables and stools left outside beside a half-lowered storefront metal shutter; soaked crumpled paper bags lie in wet puddles. In the foreground over-the-shoulder, the protagonist in the faded dark-teal reflective-stripe windbreaker is hurrying to push/steer the narrow blue-grey electric tricycle (lid strapped down, dim bulb) toward a narrow dark alley exit on the right. Further down the wet street near the campus gate, a clearly marked fictional white-and-blue flatbed enforcement truck with headlights on and two officers in sky-blue/navy rain-darkened uniforms are advancing along the road. Keep geometry chunky and surface detail restrained so motion, rain-slick lighting contrast, and spatial escape pressure dominate the frame. NO neon cyberpunk, NO UI overlay, NO real logos or plates.",
+  "outputs": [
+    "D:\\GitRepo\\CartDash\\docs\\design\\art-references\\production-pack\\street-storm-spatial-key.png"
+  ]
+}
